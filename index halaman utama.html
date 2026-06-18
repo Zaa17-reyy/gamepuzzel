@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🎮 Game Center - 4 Permainan Seru!</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <!-- Header -->
+    <div class="header">
+        <h1>🎮 GAME CENTER</h1>
+        <div class="glow">✦ ARCADE MODERN ✦</div>
+    </div>
+    <div class="subtitle">⚡ Pilih permainan favoritmu dan mulai petualangan! ⚡</div>
+
+    <!-- Menu Utama -->
+    <div id="mainMenu" class="main-menu">
+        <div class="game-grid">
+            <div class="game-card" data-game="bird">
+                <div class="card-image bird">
+                    <div class="icon">🐦</div>
+                </div>
+                <div class="card-content">
+                    <h3>Jumping Bird</h3>
+                    <p>Terbang melewati pipa! Tap atau spasi untuk melompat.</p>
+                    <button class="play-btn">🎮 Mainkan</button>
+                </div>
+            </div>
+            <div class="game-card" data-game="car">
+                <div class="card-image car">
+                    <div class="icon">🏎️</div>
+                </div>
+                <div class="card-content">
+                    <h3>Mobil-Mobilan Racing</h3>
+                    <p>Hindari kendaraan lawan! Gunakan panah kiri/kanan.</p>
+                    <button class="play-btn">🚗 Mainkan</button>
+                </div>
+            </div>
+            <div class="game-card" data-game="puzzle">
+                <div class="card-image puzzle">
+                    <div class="icon">🧩</div>
+                </div>
+                <div class="card-content">
+                    <h3>Puzzle Game 3x3</h3>
+                    <p>Susun gambar! Klik ubin untuk memindahkan.</p>
+                    <button class="play-btn">🧩 Mainkan</button>
+                </div>
+            </div>
+            <div class="game-card" data-game="mario">
+                <div class="card-image mario">
+                    <div class="icon">🍄</div>
+                </div>
+                <div class="card-content">
+                    <h3>Super Mario Fire</h3>
+                    <p>WASD untuk gerak | W 2x untuk double jump | F untuk tembak!</p>
+                    <button class="play-btn">🔥 Mainkan</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Area Game (Dinamis) -->
+    <div id="gameArea" class="game-area">
+        <div class="game-header-inline">
+            <button class="back-btn" id="backToMenu">← Kembali ke Menu</button>
+            <div class="game-stats" id="gameStats">
+                <div>⭐ Skor: <span id="currentScore">0</span></div>
+                <div>🏆 Tertinggi: <span id="highScore">0</span></div>
+            </div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="gameMessage" class="controls-info"></div>
+    </div>
+
+    <div class="footer">
+        <p>🎮 4 Permainan Seru dalam Satu Aplikasi 🎮</p>
+        <p style="font-size: 0.7em; margin-top: 5px;">Jumping Bird: Spasi/tap | Mobil: ← → | Puzzle: Klik ubin | Mario: WASD + F</p>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/game-bird.js"></script>
+<script src="js/game-car.js"></script>
+<script src="js/game-puzzle.js"></script>
+<script src="js/game-mario.js"></script>
+</body>
+</html>
